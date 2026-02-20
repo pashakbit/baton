@@ -1,0 +1,35 @@
+{
+	"common": {
+		"loading": "Загрузка...",
+		"error": "Ошибка",
+		"save": "Сохранить",
+		"cancel": "Отмена",
+		"delete": "Удалить",
+		"edit": "Редактировать",
+		"create": "Создать",
+		"search": "Поиск",
+		"settings": "Настройки",
+		"back": "Назад"
+	},
+	"app": {
+		"title": "BATON",
+		"subtitle": "Book Assistant To Our Novels"
+	},
+	"books": {
+		"title": "Мои книги",
+		"empty": "У вас пока нет книг",
+		"create": "Создать книгу",
+		"newBookTitle": "Новая книга"
+	},
+	"editor": {
+		"untitledChapter": "Без названия",
+		"wordCount": "Слов: {count}"
+	},
+	"settings": {
+		"title": "Настройки",
+		"theme": "Тема",
+		"language": "Язык",
+		"providers": "AI Провайдеры",
+		"telemetry": "Телеметрия"
+	}
+}

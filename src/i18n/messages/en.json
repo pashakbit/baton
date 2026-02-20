@@ -1,0 +1,35 @@
+{
+	"common": {
+		"loading": "Loading...",
+		"error": "Error",
+		"save": "Save",
+		"cancel": "Cancel",
+		"delete": "Delete",
+		"edit": "Edit",
+		"create": "Create",
+		"search": "Search",
+		"settings": "Settings",
+		"back": "Back"
+	},
+	"app": {
+		"title": "BATON",
+		"subtitle": "Book Assistant To Our Novels"
+	},
+	"books": {
+		"title": "My Books",
+		"empty": "You don't have any books yet",
+		"create": "Create Book",
+		"newBookTitle": "New Book"
+	},
+	"editor": {
+		"untitledChapter": "Untitled",
+		"wordCount": "Words: {count}"
+	},
+	"settings": {
+		"title": "Settings",
+		"theme": "Theme",
+		"language": "Language",
+		"providers": "AI Providers",
+		"telemetry": "Telemetry"
+	}
+}
